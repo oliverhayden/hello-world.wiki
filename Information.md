@@ -3,7 +3,7 @@
 * Links to other pages in the wiki can be specified as relative or absolute
 * Renaming pages does not update links in other pages
 
-# project page
+# GitHub Pages project page
 https://oliverhayden.github.io/hello-world/
 You can include resources with syntax like this
 <script src="https://cdn.rawgit.com/oliverhayden/hello-world/<commitnum>/subscript.js" type="text/javascript"></script>
