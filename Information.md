@@ -1,6 +1,8 @@
 # Wiki tips and tricks
 ## Links in wiki to other page
 * Links to other pages in the wiki can be specified as relative or absolute
+eg https://github.com/oliverhayden/hello-world/wiki/Information or Information 
+
 * Renaming pages does not update links in other pages
 
 # GitHub Pages project page
