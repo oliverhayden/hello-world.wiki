@@ -1,0 +1,1 @@
+http://rubyfiddle.com/riddles/18a48/2
